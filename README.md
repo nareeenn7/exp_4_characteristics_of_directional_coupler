@@ -55,7 +55,6 @@ P3 = Port 3 Output (P1 is input)
 
 P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 
----
 ## Calculation
 
 Instertion Loss (dB) = P1-P2
@@ -65,12 +64,15 @@ Coupling Factor (dB) = P1-P3
 Isolation (dB) = P1-P4
 
 Directivity (dB) = P3-P4
+<img width="1476" height="753" alt="image" src="https://github.com/user-attachments/assets/c1309d02-1435-42db-b3cc-29aa80d0771a" />
+
 
 ---
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+
+<img width="1440" height="833" alt="image" src="https://github.com/user-attachments/assets/4f4a5736-abe7-4136-a5cf-18cda0413a9a" />
 
 
 ## Precautions
@@ -82,5 +84,4 @@ Directivity (dB) = P3-P4
 ---
 
 ## Conclusion
-
-*(Write your own.)*
+ This,the characteristics of directional coupler is measured.
